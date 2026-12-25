@@ -30,3 +30,7 @@ target/
 src/main/webapp/libs/
 .externalToolBuilders
 .git-token
+
+# IDE
+.idea/
+*.iml

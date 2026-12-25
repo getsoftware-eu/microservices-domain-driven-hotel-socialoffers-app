@@ -13,7 +13,8 @@ The "Clean" (Layered) Architecture is another way to provide <b>separation of co
 
 
 ## "Hotelico" Cloud (AWS) Architecture
-![AWS](/docs/img/aws.drawio.png)
+![AWS](/docs/diagrams/aws.png)
+![AWS Bedrock Architecture](/docs/diagrams/aws-bedrock-architecture.png)
 
 ![DDD in Hexagon Architecture](/docs/img/adapterMultiDomain.JPG)
 ![Agregates is only one entry to domain entities](/docs/img/diagramm1.png)
